@@ -1,26 +1,26 @@
 # Hinders Nightclub - curated fallback board
-# generated 2026-11-29T23:38:16.392Z - update via queries.json
+# generated 2026-11-30T05:47:46.965Z - update via queries.json
 # format: videoId|title|channel
 
 == the weeknd ==
 hX9S94XsySk|The Weeknd - Hong Kong (feat. 王菲季候風) (Official Music Video)|The Weeknd
-yzTuBuRdAyA|The Weeknd - The Hills (Official Video)|The Weeknd
 O1OTWCd40bc|The Weeknd - Wicked Games (Official Video - Explicit)|The Weeknd
+yI-zb_aP0So|The Weeknd - The Party & The After Party|The Weeknd
 
 == dance 2025 ==
-EmHytNT3rMw|Tiktok Dance Battle Compilation - May 2025|One Challenge
-KwiQAwv4oCk|Tiktok Dance Mashup 2025|Lela🫐
 EAXYODSNE7U|Weekly Dance Compilation - December 2025 Part 4|One Challenge
+EmHytNT3rMw|Tiktok Dance Battle Compilation - May 2025|One Challenge
+r1SvaDUkzpM|How many TikTok dances do you know (2025)? #song#dancechallenge|Zehra
 
 == reggaeton hits ==
-bHOBKpGJBok|🔥 MIX REGGAETON 2026   FIESTA LATINA HITS 💃 KAROL G, SHAKIRA, BAD BUNNY, J BALVIN, MALUMA, OZUNA,...|Reggaeton Vibes and Salsa Viva Latina
 gRrq1RNqTjM|Reggaeton Mix 2025   The Best of Reggaeton 2025 by OSOCITY|OSOCITYNATION
-9d1x85ePscY|Reggaeton Mix Latino Vibes 2025 🔥 J Balvin, Anuel AA, Becky G, Ozuna, Nicky Jam, Shakira, Rosalia|Tropical Bull Media
+bHOBKpGJBok|🔥 MIX REGGAETON 2026   FIESTA LATINA HITS 💃 KAROL G, SHAKIRA, BAD BUNNY, J BALVIN, MALUMA, OZUNA,...|Reggaeton Vibes and Salsa Viva Latina
+qB1Xzo7iWbg|Reggaeton Old School Mix   Don Omar, Daddy Yankee, Tego Calderon    After Party By DJ Naydee|DJ Naydee
 
 == vaporwave ==
-kwVXWpFJ6fs|CHRISTMAS WEATHER CHANNEL VAPORWAVE 1993 // VHS Vaporwave With Nostalgic Visuals|utopic.dreamer
-xMBcH3zawe0|AUTUMN WEATHER CHANNEL VAPORWAVE 1989 // Nostalgic Vaporwave & VHS Aesthetics|utopic.dreamer
 FDFqzVy2nI0|ｌａｔｅ　ｎｉｇｈｔ　ｖｉｂｅｓ //  Calm Vaporwave, Deep Ambient, Slowcore, Officewave|baby.murcielaga
+kwVXWpFJ6fs|CHRISTMAS WEATHER CHANNEL VAPORWAVE 1993 // VHS Vaporwave With Nostalgic Visuals|utopic.dreamer
+ZFHPkxq3_Fc|Vaporwave Radio 24/7 🔴 Music From an Empty Mall — Mallsoft & Chill LIVE|PURPLEMALL
 
 == synthwave mix ==
 4xDzrJKXOOY|synthwave radio 🌌 beats to chill/game to|Lofi Girl

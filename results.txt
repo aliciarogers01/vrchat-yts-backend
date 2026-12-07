@@ -1,28 +1,28 @@
 # Hinders Nightclub - curated fallback board
-# generated 2026-12-06T23:50:23.313Z - update via queries.json
+# generated 2026-12-07T05:50:49.321Z - update via queries.json
 # format: videoId|title|channel
 
 == the weeknd ==
-yzTuBuRdAyA|The Weeknd - The Hills (Official Video)|The Weeknd
 O1OTWCd40bc|The Weeknd - Wicked Games (Official Video - Explicit)|The Weeknd
+yzTuBuRdAyA|The Weeknd - The Hills (Official Video)|The Weeknd
 hX9S94XsySk|The Weeknd - Hong Kong (feat. 王菲季候風) (Official Music Video)|The Weeknd
 
 == dance 2025 ==
-Ds7dfLGXHls|TOP 5 Most Popular Tiktok Mashup Challenge Dance Compilation - October 2025|One Challenge
 KwiQAwv4oCk|Tiktok Dance Mashup 2025|Lela🫐
-FcSjWMtQkCs|Popular Dance Trends Compiltion - January 2025 🎉 Part 1|One Challenge
+zEw3q5UeJ3c|DANCE REMIX 2026- Top Remixes of Popular Songs 2026 - DJ Nightclub Party EDM Remix Mix 2025|EDM Ocean
+Ym8hNu4DrgI|Global Dance Music 2025 Mix 🔥 Top 50 Most Listened Dance Songs 2025 HITS MIX|Global Records
 
 == reggaeton hits ==
 9d1x85ePscY|Reggaeton Mix Latino Vibes 2025 🔥 J Balvin, Anuel AA, Becky G, Ozuna, Nicky Jam, Shakira, Rosalia|Tropical Bull Media
-S9VnFr3MhKI|Turn the Heat Up: Ricky Martin, Shakira, Maluma Mix 2026 🔊|Fuego Latino
-wnJ6LuUFpMo|J Balvin, Willy William - Mi Gente (Official Video)|J Balvin and Willy William
+bHOBKpGJBok|🔥 MIX REGGAETON 2026   FIESTA LATINA HITS 💃 KAROL G, SHAKIRA, BAD BUNNY, J BALVIN, MALUMA, OZUNA,...|Reggaeton Vibes and Salsa Viva Latina
+gRrq1RNqTjM|Reggaeton Mix 2025   The Best of Reggaeton 2025 by OSOCITY|OSOCITYNATION
 
 == vaporwave ==
-tLYL_3NcJck|ＶＨＳ  １９９８． // Synthwave, Dreamwave, Vaporwave, Chillsynth|Luminescence
 ZFHPkxq3_Fc|Vaporwave Radio 24/7 🔴 Music From an Empty Mall — Mallsoft & Chill LIVE|PURPLEMALL
-xMBcH3zawe0|AUTUMN WEATHER CHANNEL VAPORWAVE 1989 // Nostalgic Vaporwave & VHS Aesthetics|utopic.dreamer
+FZUfiW3W1KY|NEON PALM MALL (Vaporwave Mix + Video)|SPLIFF RADIOショー
+7nuKTqe4E7o|After Dark [Vaporwave, Mallsoft, Latenight lofi Mix]|Xnot
 
 == synthwave mix ==
-4xDzrJKXOOY|synthwave radio 🌌 beats to chill/game to|Lofi Girl
 6aouLxiL4Cw|B A D L A N D S - A Synthwave Mix for Galactic Explorers   Vol. 1|INEXED
-E8CaKFh52CU|Ｅ Ｘ Ｏ Ｄ Ｕ Ｓ //  Synthwave - Dreamwave - Retrowave [2026 Remastered]|INEXED
+QqjVD-qPZ3M|Synthwave Electric Mixtape I   For Study Relax|Holod-TV
+ZpOS_3Tcm7Q|Summer 1985 – 1 Hour Synthwave Night Drive Mix|Velura Synthwave

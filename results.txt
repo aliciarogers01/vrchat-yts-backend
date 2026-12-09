@@ -1,28 +1,28 @@
 # Hinders Nightclub - curated fallback board
-# generated 2026-12-08T22:57:44.093Z - update via queries.json
+# generated 2026-12-09T09:10:53.050Z - update via queries.json
 # format: videoId|title|channel
 
 == the weeknd ==
-ygTZZpVkmKg|The Weeknd - After Hours (Audio)|The Weeknd
-5TAko3RH0bk|The Weeknd - The Morning|The Weeknd
-5EpyN_6dqyk|The Weeknd, Playboi Carti - Timeless (Official Video)|The Weeknd
+yzTuBuRdAyA|The Weeknd - The Hills (Official Video)|The Weeknd
+lQka-3vBUiU|THE WEEKND PLAYLIST 🔥 Best Hits Collection   Blinding Lights, Starboy, Save Your Tears,|chill tide music
+O1OTWCd40bc|The Weeknd - Wicked Games (Official Video - Explicit)|The Weeknd
 
 == dance 2025 ==
 KwiQAwv4oCk|Tiktok Dance Mashup 2025|Lela🫐
-KFa1kI8bSjs|TikTok mashup 2025!🐚|Tropical Dances
-Ym8hNu4DrgI|Global Dance Music 2025 Mix 🔥 Top 50 Most Listened Dance Songs 2025 HITS MIX|Global Records
+EmHytNT3rMw|Tiktok Dance Battle Compilation - May 2025|One Challenge
+Ds7dfLGXHls|TOP 5 Most Popular Tiktok Mashup Challenge Dance Compilation - October 2025|One Challenge
 
 == reggaeton hits ==
-qB1Xzo7iWbg|Reggaeton Old School Mix   Don Omar, Daddy Yankee, Tego Calderon    After Party By DJ Naydee|DJ Naydee
 9d1x85ePscY|Reggaeton Mix Latino Vibes 2025 🔥 J Balvin, Anuel AA, Becky G, Ozuna, Nicky Jam, Shakira, Rosalia|Tropical Bull Media
-wnJ6LuUFpMo|J Balvin, Willy William - Mi Gente (Official Video)|J Balvin and Willy William
+C3lXxoQPqoA|Rakata|Wisin & Yandel
+3X9wEwulYhk|Wisin - Escápate Conmigo (Official Video) ft. Ozuna|Wisin
 
 == vaporwave ==
-ihCgVnhCjdE|Christmas vaporwave but you're in an empty mall in the '90s.|utopic.dreamer
 ZFHPkxq3_Fc|Vaporwave Radio 24/7 🔴 Music From an Empty Mall — Mallsoft & Chill LIVE|PURPLEMALL
-zoCta9OSop0|POV: IT'S CHRISTMAS IN 1996 // Vaporwave VHS Nostalgia Mix|driftive dreams
+tLYL_3NcJck|ＶＨＳ  １９９８． // Synthwave, Dreamwave, Vaporwave, Chillsynth|Luminescence
+FDFqzVy2nI0|ｌａｔｅ　ｎｉｇｈｔ　ｖｉｂｅｓ //  Calm Vaporwave, Deep Ambient, Slowcore, Officewave|baby.murcielaga
 
 == synthwave mix ==
 6aouLxiL4Cw|B A D L A N D S - A Synthwave Mix for Galactic Explorers   Vol. 1|INEXED
 QqjVD-qPZ3M|Synthwave Electric Mixtape I   For Study Relax|Holod-TV
-4xDzrJKXOOY|synthwave radio 🌌 beats to chill/game to|Lofi Girl
+1wBNgz8ciZQ|Synthwave Cyberpunk Mixtape   Volume Three|MrSuicideSheep

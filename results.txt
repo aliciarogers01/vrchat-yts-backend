@@ -1,26 +1,26 @@
 # Hinders Nightclub - curated fallback board
-# generated 2026-12-17T21:43:13.091Z - update via queries.json
+# generated 2026-12-18T03:41:14.594Z - update via queries.json
 # format: videoId|title|channel
 
 == the weeknd ==
-8HbTVEnDTAU|Justice & The Weeknd - My Only Vice [From GTAVI: Original Score]|Justice
+O1OTWCd40bc|The Weeknd - Wicked Games (Official Video - Explicit)|The Weeknd
+bhuXfMbjqbY|Best Playlist of The Weeknd Greatest Hits Collection 🔥|Global 90's
 yzTuBuRdAyA|The Weeknd - The Hills (Official Video)|The Weeknd
-qFLhGq0060w|The Weeknd - I Feel It Coming ft. Daft Punk (Official Video)|The Weeknd
 
 == dance 2025 ==
-KwiQAwv4oCk|Tiktok Dance Mashup 2025|Lela🫐
-FK1tcu7DrDE|VIRAL DANCE 2025   Nonstop Tiktok Dance Workout l Zumba Dance|AMAZING Carlo Balingit - BMD CREW
-zEw3q5UeJ3c|DANCE REMIX 2026- Top Remixes of Popular Songs 2026 - DJ Nightclub Party EDM Remix Mix 2025|EDM Ocean
+Ct6YvfFr5MU|🔥 Viral Dance Trends #5   TikTok Dance Compilation 2025|Dance Hub
+_Wg7LWQ-uZc|TIKTOK DANCE MASHUP 2025   Trending Dance Compilation - SEPTEMBER 2025   Part 1  #tiktok #dance|CHALA VIDZ
+FcSjWMtQkCs|Popular Dance Trends Compiltion - January 2025 🎉 Part 1|One Challenge
 
 == reggaeton hits ==
 9d1x85ePscY|Reggaeton Mix Latino Vibes 2025 🔥 J Balvin, Anuel AA, Becky G, Ozuna, Nicky Jam, Shakira, Rosalia|Tropical Bull Media
 mkcFQWvU0gM|Old School Reggaeton Mix   The Best of Old School Reggaeton by OSOCITY|OSOCITYNATION
-qCi6m-aXp7M|REGGAETON VIEJO 2000S🔥DON OMAR, DADDY YANKEE, PLAN B, WISIN Y YANDEL - CANCIONES CLÁSICAS👍💬|Rock Anthems Forever Official
+3X9wEwulYhk|Wisin - Escápate Conmigo (Official Video) ft. Ozuna|Wisin
 
 == vaporwave ==
-tLYL_3NcJck|ＶＨＳ  １９９８． // Synthwave, Dreamwave, Vaporwave, Chillsynth|Luminescence
 FZUfiW3W1KY|NEON PALM MALL (Vaporwave Mix + Video)|SPLIFF RADIOショー
 FDFqzVy2nI0|ｌａｔｅ　ｎｉｇｈｔ　ｖｉｂｅｓ //  Calm Vaporwave, Deep Ambient, Slowcore, Officewave|baby.murcielaga
+tLYL_3NcJck|ＶＨＳ  １９９８． // Synthwave, Dreamwave, Vaporwave, Chillsynth|Luminescence
 
 == synthwave mix ==
 oAV-RKImDCQ|V E S P E R  (Chillwave - Synthwave - Retrowave MIX)|INEXED

@@ -1,15 +1,15 @@
 # Hinders Nightclub - curated fallback board
-# generated 2026-12-20T16:42:17.841Z - update via queries.json
+# generated 2026-12-20T21:00:03.336Z - update via queries.json
 # format: videoId|title|channel
 
 == the weeknd ==
 bhuXfMbjqbY|Best Playlist of The Weeknd Greatest Hits Collection 🔥|Global 90's
-yzTuBuRdAyA|The Weeknd - The Hills (Official Video)|The Weeknd
 O1OTWCd40bc|The Weeknd - Wicked Games (Official Video - Explicit)|The Weeknd
+YVCV6hyv7ac|The Weeknd - Trust Issues (Remix)|The Weeknd
 
 == dance 2025 ==
-KwiQAwv4oCk|Tiktok Dance Mashup 2025|Lela🫐
 zEw3q5UeJ3c|DANCE REMIX 2026- Top Remixes of Popular Songs 2026 - DJ Nightclub Party EDM Remix Mix 2025|EDM Ocean
+KwiQAwv4oCk|Tiktok Dance Mashup 2025|Lela🫐
 pTGxDGOkiSk|Party songs 2025 🌈 Best dance songs 2025 ~ Songs that make you dance|Love Life Lyrics
 
 == reggaeton hits ==
@@ -18,9 +18,9 @@ qCi6m-aXp7M|REGGAETON VIEJO 2000S🔥DON OMAR, DADDY YANKEE, PLAN B, WISIN Y YAN
 mkcFQWvU0gM|Old School Reggaeton Mix   The Best of Old School Reggaeton by OSOCITY|OSOCITYNATION
 
 == vaporwave ==
-tLYL_3NcJck|ＶＨＳ  １９９８． // Synthwave, Dreamwave, Vaporwave, Chillsynth|Luminescence
 FZUfiW3W1KY|NEON PALM MALL (Vaporwave Mix + Video)|SPLIFF RADIOショー
-_Gajv2yJt5M|𝟭𝟵𝟵𝟵 𝗗𝗥𝗜𝗙𝗧 𝗜𝗡𝗧𝗢 𝗠𝗘𝗠𝗢𝗥𝗬 // Synthwave, Vaporwave, Cyberpunk, Chillwave, Retrowave, Dreamwave Playlist|Moebius FM
+nli9sZhWgtM|5 Hours Of Smooth Weather Channel Vaporwave   Smooth Jazz|Weatherline International
+aQkPcPqTq4M|MACINTOSH PLUS - リサフランク420 / 現代のコンピュー  (reupload)|ChocolateGinger
 
 == synthwave mix ==
 6aouLxiL4Cw|B A D L A N D S - A Synthwave Mix for Galactic Explorers   Vol. 1|INEXED

@@ -1,28 +1,28 @@
 # Hinders Nightclub - curated fallback board
-# generated 2026-12-21T14:01:04.318Z - update via queries.json
+# generated 2026-12-21T23:58:31.267Z - update via queries.json
 # format: videoId|title|channel
 
 == the weeknd ==
 yzTuBuRdAyA|The Weeknd - The Hills (Official Video)|The Weeknd
 O1OTWCd40bc|The Weeknd - Wicked Games (Official Video - Explicit)|The Weeknd
-PCJeSeGfJu0|THE WEEKND   Greatest Hits 2026   Top 15 Hits Playlist Of All Time 🔥|Global 90's
+hX9S94XsySk|The Weeknd - Hong Kong (feat. 王菲季候風) (Official Music Video)|The Weeknd
 
 == dance 2025 ==
 KwiQAwv4oCk|Tiktok Dance Mashup 2025|Lela🫐
-Q_w2pSTOWlY|Tik tok dance 2025-2026|PARK_MISO_007
-Ym8hNu4DrgI|Global Dance Music 2025 Mix 🔥 Top 50 Most Listened Dance Songs 2025 HITS MIX|Global Records
+uDmQUYWzZ4o|DJ REMIX 2026 - Remixes & Mashups of Popular Songs 2026   DJ Remix Song Club Music Disco Dance Mix|Valentino Sirolli
+zEw3q5UeJ3c|DANCE REMIX 2026- Top Remixes of Popular Songs 2026 - DJ Nightclub Party EDM Remix Mix 2025|EDM Ocean
 
 == reggaeton hits ==
 9d1x85ePscY|Reggaeton Mix Latino Vibes 2025 🔥 J Balvin, Anuel AA, Becky G, Ozuna, Nicky Jam, Shakira, Rosalia|Tropical Bull Media
-qCi6m-aXp7M|REGGAETON VIEJO 2000S🔥DON OMAR, DADDY YANKEE, PLAN B, WISIN Y YANDEL - CANCIONES CLÁSICAS👍💬|Rock Anthems Forever Official
-M1hV7xwWvZk|MIX REGGAETON 2026 🔥 LOS MEJORES HITS LATINOS   KAROL G, SHAKIRA, MALUMA, BAD BUNNY, LUIS FONSI|Reggaeton Bravora
+mkcFQWvU0gM|Old School Reggaeton Mix   The Best of Old School Reggaeton by OSOCITY|OSOCITYNATION
+6xLn5-lf0BI|TOP REGGAETON HITS 2027 🔥 Peso Pluma, Bad Bunny, Feid, KAROL G, Daddy Yankee|Easy Flow and 3 more
 
 == vaporwave ==
 FZUfiW3W1KY|NEON PALM MALL (Vaporwave Mix + Video)|SPLIFF RADIOショー
+tLYL_3NcJck|ＶＨＳ  １９９８． // Synthwave, Dreamwave, Vaporwave, Chillsynth|Luminescence
 FDFqzVy2nI0|ｌａｔｅ　ｎｉｇｈｔ　ｖｉｂｅｓ //  Calm Vaporwave, Deep Ambient, Slowcore, Officewave|baby.murcielaga
-xMBcH3zawe0|AUTUMN WEATHER CHANNEL VAPORWAVE 1989 // Nostalgic Vaporwave & VHS Aesthetics|utopic.dreamer
 
 == synthwave mix ==
+6aouLxiL4Cw|B A D L A N D S - A Synthwave Mix for Galactic Explorers   Vol. 1|INEXED
 oAV-RKImDCQ|V E S P E R  (Chillwave - Synthwave - Retrowave MIX)|INEXED
 QBEvosdra48|YEAR 2170   Chill Synthwave Mix for Deep Focus & Productivity|NowhereTravelers
-4xDzrJKXOOY|synthwave radio 🌌 beats to chill/game to|Lofi Girl

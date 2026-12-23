@@ -1,5 +1,5 @@
 # Hinders Nightclub - curated fallback board
-# generated 2026-12-22T22:41:46.235Z - update via queries.json
+# generated 2026-12-23T04:31:25.470Z - update via queries.json
 # format: videoId|title|channel
 
 == the weeknd ==
@@ -8,21 +8,21 @@ yzTuBuRdAyA|The Weeknd - The Hills (Official Video)|The Weeknd
 PCJeSeGfJu0|THE WEEKND   Greatest Hits 2026   Top 15 Hits Playlist Of All Time 🔥|Global 90's
 
 == dance 2025 ==
-KwiQAwv4oCk|Tiktok Dance Mashup 2025|Lela🫐
-wiHPbzpeeyI|TOP 10 Dance Auditions Of 2025|Got Talent Shorts
-zEw3q5UeJ3c|DANCE REMIX 2026- Top Remixes of Popular Songs 2026 - DJ Nightclub Party EDM Remix Mix 2025|EDM Ocean
+_Wg7LWQ-uZc|TIKTOK DANCE MASHUP 2025   Trending Dance Compilation - SEPTEMBER 2025   Part 1  #tiktok #dance|CHALA VIDZ
+Ct6YvfFr5MU|🔥 Viral Dance Trends #5   TikTok Dance Compilation 2025|Dance Hub
+FcSjWMtQkCs|Popular Dance Trends Compiltion - January 2025 🎉 Part 1|One Challenge
 
 == reggaeton hits ==
 9d1x85ePscY|Reggaeton Mix Latino Vibes 2025 🔥 J Balvin, Anuel AA, Becky G, Ozuna, Nicky Jam, Shakira, Rosalia|Tropical Bull Media
-6xLn5-lf0BI|TOP REGGAETON HITS 2027 🔥 Peso Pluma, Bad Bunny, Feid, KAROL G, Daddy Yankee|Easy Flow and 3 more
+juRFjpB5Ppg|Tití Me Preguntó|Bad Bunny
 3X9wEwulYhk|Wisin - Escápate Conmigo (Official Video) ft. Ozuna|Wisin
 
 == vaporwave ==
-ea_UOPzuyZU|ｅｎｔｅｒｉｎｇ  ｔｈｅ  ｐｌａｚａ．．． (Assorted Vaporwave Mix/Compilation #2   2+ Hours)|Ｓoｕnｄ Ｓtａtｉoｎ
 FZUfiW3W1KY|NEON PALM MALL (Vaporwave Mix + Video)|SPLIFF RADIOショー
 FDFqzVy2nI0|ｌａｔｅ　ｎｉｇｈｔ　ｖｉｂｅｓ //  Calm Vaporwave, Deep Ambient, Slowcore, Officewave|baby.murcielaga
+qq8d9R41gTM|THE VIDEO STORE (Vaporwave & Synth Mix)|Jason Sanders
 
 == synthwave mix ==
 oAV-RKImDCQ|V E S P E R  (Chillwave - Synthwave - Retrowave MIX)|INEXED
-4xDzrJKXOOY|synthwave radio 🌌 beats to chill/game to|Lofi Girl
 6aouLxiL4Cw|B A D L A N D S - A Synthwave Mix for Galactic Explorers   Vol. 1|INEXED
+4xDzrJKXOOY|synthwave radio 🌌 beats to chill/game to|Lofi Girl

@@ -1,28 +1,28 @@
 # Hinders Nightclub - curated fallback board
-# generated 2026-12-24T13:06:39.656Z - update via queries.json
+# generated 2026-12-24T22:25:53.874Z - update via queries.json
 # format: videoId|title|channel
 
 == the weeknd ==
 PCJeSeGfJu0|THE WEEKND   Greatest Hits 2026   Top 15 Hits Playlist Of All Time 🔥|Global 90's
-DgBM12cGM-Q|THE WEEKND   Late Night Drive Playlist|Jostynsc
-FXelKkEzDwc|the weeknd songs you only listen to at 3am|orpheus
+diW6jXhLE0E|The Weeknd - Party Monster (Official Video)|The Weeknd
+1XqIWr_WqM4|The Weeknd - Is There Someone Else? (Official Video)|The Weeknd
 
 == dance 2025 ==
 KwiQAwv4oCk|Tiktok Dance Mashup 2025|Lela🫐
-l6mXhS03BMA|TikTok mashup 2025!☁️|Tropical Dances
+FK1tcu7DrDE|VIRAL DANCE 2025   Nonstop Tiktok Dance Workout l Zumba Dance|AMAZING Carlo Balingit - BMD CREW
 zEw3q5UeJ3c|DANCE REMIX 2026- Top Remixes of Popular Songs 2026 - DJ Nightclub Party EDM Remix Mix 2025|EDM Ocean
 
 == reggaeton hits ==
 9d1x85ePscY|Reggaeton Mix Latino Vibes 2025 🔥 J Balvin, Anuel AA, Becky G, Ozuna, Nicky Jam, Shakira, Rosalia|Tropical Bull Media
-M1hV7xwWvZk|MIX REGGAETON 2026 🔥 LOS MEJORES HITS LATINOS   KAROL G, SHAKIRA, MALUMA, BAD BUNNY, LUIS FONSI|Reggaeton Bravora
-juRFjpB5Ppg|Tití Me Preguntó|Bad Bunny
+nRWVDXM7eW4|Latin Hits Mix 2020 - Maluma, Luis Fonsi, Ozuna, J Balvin, CNCO, J Balvin|Lo Mejor de Pop Latino
+qCi6m-aXp7M|REGGAETON VIEJO 2000S🔥DON OMAR, DADDY YANKEE, PLAN B, WISIN Y YANDEL - CANCIONES CLÁSICAS👍💬|Rock Anthems Forever Official
 
 == vaporwave ==
+FZUfiW3W1KY|NEON PALM MALL (Vaporwave Mix + Video)|SPLIFF RADIOショー
 ea_UOPzuyZU|ｅｎｔｅｒｉｎｇ  ｔｈｅ  ｐｌａｚａ．．． (Assorted Vaporwave Mix/Compilation #2   2+ Hours)|Ｓoｕnｄ Ｓtａtｉoｎ
-dn9x_Sy9WIA|Northside Mall™ [Vaporwave Mix]|opal東京
-4xDzrJKXOOY|synthwave radio 🌌 beats to chill/game to|Lofi Girl
+tLYL_3NcJck|ＶＨＳ  １９９８． // Synthwave, Dreamwave, Vaporwave, Chillsynth|Luminescence
 
 == synthwave mix ==
+6aouLxiL4Cw|B A D L A N D S - A Synthwave Mix for Galactic Explorers   Vol. 1|INEXED
 4xDzrJKXOOY|synthwave radio 🌌 beats to chill/game to|Lofi Girl
-oAV-RKImDCQ|V E S P E R  (Chillwave - Synthwave - Retrowave MIX)|INEXED
-E8CaKFh52CU|Ｅ Ｘ Ｏ Ｄ Ｕ Ｓ //  Synthwave - Dreamwave - Retrowave [2026 Remastered]|INEXED
+QBEvosdra48|YEAR 2170   Chill Synthwave Mix for Deep Focus & Productivity|NowhereTravelers

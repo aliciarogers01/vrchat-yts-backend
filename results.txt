@@ -1,28 +1,28 @@
 # Hinders Nightclub - curated fallback board
-# generated 2026-12-26T04:17:03.999Z - update via queries.json
+# generated 2026-12-26T12:18:29.464Z - update via queries.json
 # format: videoId|title|channel
 
 == the weeknd ==
-O1OTWCd40bc|The Weeknd - Wicked Games (Official Video - Explicit)|The Weeknd
+4NRXx6U8ABQ|The Weeknd - Blinding Lights (Official Video)|The Weeknd
 yzTuBuRdAyA|The Weeknd - The Hills (Official Video)|The Weeknd
-xe_iCkFsQKE|The Weeknd - Earned It (from Fifty Shades Of Grey) (Official Lyric Video)|The Weeknd
+M4ZoCHID9GI|The Weeknd - Call Out My Name (Official Video)|The Weeknd
 
 == dance 2025 ==
 KwiQAwv4oCk|Tiktok Dance Mashup 2025|Lela🫐
 FK1tcu7DrDE|VIRAL DANCE 2025   Nonstop Tiktok Dance Workout l Zumba Dance|AMAZING Carlo Balingit - BMD CREW
-pTGxDGOkiSk|Party songs 2025 🌈 Best dance songs 2025 ~ Songs that make you dance|Love Life Lyrics
+wiHPbzpeeyI|TOP 10 Dance Auditions Of 2025|Got Talent Shorts
 
 == reggaeton hits ==
 9d1x85ePscY|Reggaeton Mix Latino Vibes 2025 🔥 J Balvin, Anuel AA, Becky G, Ozuna, Nicky Jam, Shakira, Rosalia|Tropical Bull Media
-nRWVDXM7eW4|Latin Hits Mix 2020 - Maluma, Luis Fonsi, Ozuna, J Balvin, CNCO, J Balvin|Lo Mejor de Pop Latino
+3X9wEwulYhk|Wisin - Escápate Conmigo (Official Video) ft. Ozuna|Wisin
 mkcFQWvU0gM|Old School Reggaeton Mix   The Best of Old School Reggaeton by OSOCITY|OSOCITYNATION
 
 == vaporwave ==
-FZUfiW3W1KY|NEON PALM MALL (Vaporwave Mix + Video)|SPLIFF RADIOショー
+ea_UOPzuyZU|ｅｎｔｅｒｉｎｇ  ｔｈｅ  ｐｌａｚａ．．． (Assorted Vaporwave Mix/Compilation #2   2+ Hours)|Ｓoｕnｄ Ｓtａtｉoｎ
 nli9sZhWgtM|5 Hours Of Smooth Weather Channel Vaporwave   Smooth Jazz|Weatherline International
-mMMo0asCzxI|1 Hour Of Smooth Weather Channel Vaporwave for Deep Work|Weatherline International
+tLYL_3NcJck|ＶＨＳ  １９９８． // Synthwave, Dreamwave, Vaporwave, Chillsynth|Luminescence
 
 == synthwave mix ==
-oAV-RKImDCQ|V E S P E R  (Chillwave - Synthwave - Retrowave MIX)|INEXED
-qQqz5p6Ev94|COLD FRONT [Chillsynth/Lofi Synthwave Mix]|Electronic Gems
+QBEvosdra48|YEAR 2170   Chill Synthwave Mix for Deep Focus & Productivity|NowhereTravelers
 6aouLxiL4Cw|B A D L A N D S - A Synthwave Mix for Galactic Explorers   Vol. 1|INEXED
+oAV-RKImDCQ|V E S P E R  (Chillwave - Synthwave - Retrowave MIX)|INEXED

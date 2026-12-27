@@ -1,28 +1,28 @@
 # Hinders Nightclub - curated fallback board
-# generated 2026-12-27T12:32:51.817Z - update via queries.json
+# generated 2026-12-27T21:49:01.951Z - update via queries.json
 # format: videoId|title|channel
 
 == the weeknd ==
-O1OTWCd40bc|The Weeknd - Wicked Games (Official Video - Explicit)|The Weeknd
-34Na4j8AVgA|The Weeknd - Starboy ft. Daft Punk (Official Video)|The Weeknd
-1DpH-icPpl0|The Weeknd - Heartless (Official Video)|The Weeknd
+yzTuBuRdAyA|The Weeknd - The Hills (Official Video)|The Weeknd
+casgaAIJcSs|The Weeknd, Michael McDonald, Justice “My Only Vice” & “Starting From Zero” GTAVI - The Game Awards|The Weeknd and 4 more
+8HbTVEnDTAU|Justice & The Weeknd - My Only Vice [From GTAVI: Original Score]|Justice and The Weeknd
 
 == dance 2025 ==
 KwiQAwv4oCk|Tiktok Dance Mashup 2025|Lela🫐
-KFa1kI8bSjs|TikTok mashup 2025!🐚|Tropical Dances
+zEw3q5UeJ3c|DANCE REMIX 2026- Top Remixes of Popular Songs 2026 - DJ Nightclub Party EDM Remix Mix 2025|EDM Ocean
 l6mXhS03BMA|TikTok mashup 2025!☁️|Tropical Dances
 
 == reggaeton hits ==
 9d1x85ePscY|Reggaeton Mix Latino Vibes 2025 🔥 J Balvin, Anuel AA, Becky G, Ozuna, Nicky Jam, Shakira, Rosalia|Tropical Bull Media
-juRFjpB5Ppg|Tití Me Preguntó|Bad Bunny
+qCi6m-aXp7M|REGGAETON VIEJO 2000S🔥DON OMAR, DADDY YANKEE, PLAN B, WISIN Y YANDEL - CANCIONES CLÁSICAS👍💬|Rock Anthems Forever Official
 3X9wEwulYhk|Wisin - Escápate Conmigo (Official Video) ft. Ozuna|Wisin
 
 == vaporwave ==
 ea_UOPzuyZU|ｅｎｔｅｒｉｎｇ  ｔｈｅ  ｐｌａｚａ．．． (Assorted Vaporwave Mix/Compilation #2   2+ Hours)|Ｓoｕnｄ Ｓtａtｉoｎ
-QPAHVS-e1NM|Midnight Television (Vaporwave Mix + Video)|SPLIFF RADIOショー
-dLN1DfURDjc|~// Mall Walking // 1 Hour Mallsoft / Vaporwave Music //~|Deep Sea Current
+tLYL_3NcJck|ＶＨＳ  １９９８． // Synthwave, Dreamwave, Vaporwave, Chillsynth|Luminescence
+FZUfiW3W1KY|NEON PALM MALL (Vaporwave Mix + Video)|SPLIFF RADIOショー
 
 == synthwave mix ==
+4xDzrJKXOOY|synthwave radio 🌌 beats to chill/game to|Lofi Girl
+oAV-RKImDCQ|V E S P E R  (Chillwave - Synthwave - Retrowave MIX)|INEXED
 6aouLxiL4Cw|B A D L A N D S - A Synthwave Mix for Galactic Explorers   Vol. 1|INEXED
-QBEvosdra48|YEAR 2170   Chill Synthwave Mix for Deep Focus & Productivity|NowhereTravelers
-QqjVD-qPZ3M|Synthwave Electric Mixtape I   For Study Relax|Holod-TV

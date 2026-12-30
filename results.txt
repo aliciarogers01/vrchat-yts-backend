@@ -1,28 +1,28 @@
 # Hinders Nightclub - curated fallback board
-# generated 2026-12-30T04:40:53.824Z - update via queries.json
+# generated 2026-12-30T13:33:07.081Z - update via queries.json
 # format: videoId|title|channel
 
 == the weeknd ==
-O1OTWCd40bc|The Weeknd - Wicked Games (Official Video - Explicit)|The Weeknd
--OMptcPcw0Y|The Weeknd - Acquainted (Official Audio)|The Weeknd
-yzTuBuRdAyA|The Weeknd - The Hills (Official Video)|The Weeknd
+4NRXx6U8ABQ|The Weeknd - Blinding Lights (Official Video)|The Weeknd
+1DpH-icPpl0|The Weeknd - Heartless (Official Video)|The Weeknd
+JPIhUaONiLU|The Weeknd - Often (NSFW) (Official Video)|The Weeknd
 
 == dance 2025 ==
 KwiQAwv4oCk|Tiktok Dance Mashup 2025|Lela🫐
+FK1tcu7DrDE|VIRAL DANCE 2025   Nonstop Tiktok Dance Workout l Zumba Dance|AMAZING Carlo Balingit - BMD CREW
 zEw3q5UeJ3c|DANCE REMIX 2026- Top Remixes of Popular Songs 2026 - DJ Nightclub Party EDM Remix Mix 2025|EDM Ocean
-wiHPbzpeeyI|TOP 10 Dance Auditions Of 2025|Got Talent Shorts
 
 == reggaeton hits ==
-ly9r4mVBR34|Reggaeton Dance Playlist 2026 🌴 Most Played Latin Party Vibes   Club Mix|Reggaeton Lounge
 9d1x85ePscY|Reggaeton Mix Latino Vibes 2025 🔥 J Balvin, Anuel AA, Becky G, Ozuna, Nicky Jam, Shakira, Rosalia|Tropical Bull Media
-gRrq1RNqTjM|Reggaeton Mix 2025   The Best of Reggaeton 2025 by OSOCITY|OSOCITYNATION
+qCi6m-aXp7M|REGGAETON VIEJO 2000S🔥DON OMAR, DADDY YANKEE, PLAN B, WISIN Y YANDEL - CANCIONES CLÁSICAS👍💬|Rock Anthems Forever Official
+nRWVDXM7eW4|Latin Hits Mix 2020 - Maluma, Luis Fonsi, Ozuna, J Balvin, CNCO, J Balvin|Lo Mejor de Pop Latino
 
 == vaporwave ==
 ea_UOPzuyZU|ｅｎｔｅｒｉｎｇ  ｔｈｅ  ｐｌａｚａ．．． (Assorted Vaporwave Mix/Compilation #2   2+ Hours)|Ｓoｕnｄ Ｓtａtｉoｎ
-FZUfiW3W1KY|NEON PALM MALL (Vaporwave Mix + Video)|SPLIFF RADIOショー
-B1BVfNK1yzQ|Saint Pepsi Greatest Hits - Vaporwave Mix|nostalgia.mp4
+nli9sZhWgtM|5 Hours Of Smooth Weather Channel Vaporwave   Smooth Jazz|Weatherline International
+tLYL_3NcJck|ＶＨＳ  １９９８． // Synthwave, Dreamwave, Vaporwave, Chillsynth|Luminescence
 
 == synthwave mix ==
 QBEvosdra48|YEAR 2170   Chill Synthwave Mix for Deep Focus & Productivity|NowhereTravelers
-oAV-RKImDCQ|V E S P E R  (Chillwave - Synthwave - Retrowave MIX)|INEXED
+E8CaKFh52CU|Ｅ Ｘ Ｏ Ｄ Ｕ Ｓ //  Synthwave - Dreamwave - Retrowave [2026 Remastered]|INEXED
 qQqz5p6Ev94|COLD FRONT [Chillsynth/Lofi Synthwave Mix]|Electronic Gems

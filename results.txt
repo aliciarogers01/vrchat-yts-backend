@@ -1,28 +1,28 @@
 # Hinders Nightclub - curated fallback board
-# generated 2026-12-30T23:12:20.732Z - update via queries.json
+# generated 2026-12-31T04:46:10.462Z - update via queries.json
 # format: videoId|title|channel
 
 == the weeknd ==
 O1OTWCd40bc|The Weeknd - Wicked Games (Official Video - Explicit)|The Weeknd
-2AH5l-vrY9Q|The Weeknd - Die For You (Audio)|The Weeknd
-8HbTVEnDTAU|Justice & The Weeknd - My Only Vice [From GTAVI: Original Score]|Justice and The Weeknd
+KEI4qSrkPAs|The Weeknd - Can't Feel My Face (Official Video)|The Weeknd
+hX9S94XsySk|The Weeknd - Hong Kong (feat. 王菲季候風) (Official Music Video)|The Weeknd
 
 == dance 2025 ==
 KwiQAwv4oCk|Tiktok Dance Mashup 2025|Lela🫐
-wiHPbzpeeyI|TOP 10 Dance Auditions Of 2025|Got Talent Shorts
-KFa1kI8bSjs|TikTok mashup 2025!🐚|Tropical Dances
+eWjDR9Cq-ck|New Year Mix 2027   Party Club Dance Music 2027 - Best Remixes Of Popular Songs 2026 (DJ Silviu M)|Dj Silviu M Official
+zEw3q5UeJ3c|DANCE REMIX 2026- Top Remixes of Popular Songs 2026 - DJ Nightclub Party EDM Remix Mix 2025|EDM Ocean
 
 == reggaeton hits ==
 9d1x85ePscY|Reggaeton Mix Latino Vibes 2025 🔥 J Balvin, Anuel AA, Becky G, Ozuna, Nicky Jam, Shakira, Rosalia|Tropical Bull Media
-dlvk4eMhFkU|🔥 Latin Pop Party Remix 2026 🔥 Best Reggaeton Vibes x Dancehall Hits Playlist|Summer Vibes Latin
-TXWNTSHe8Jk|NEW MIX REGGAETON 🔥 JUNIO 2025 🔥PESO PLUMA , KAROL G , Bad Bunny, Daddy Yankee, Myke Towers, Feid|Magic Reggaeton
+mkcFQWvU0gM|Old School Reggaeton Mix   The Best of Old School Reggaeton by OSOCITY|OSOCITYNATION
+juRFjpB5Ppg|Tití Me Preguntó|Bad Bunny
 
 == vaporwave ==
 ea_UOPzuyZU|ｅｎｔｅｒｉｎｇ  ｔｈｅ  ｐｌａｚａ．．． (Assorted Vaporwave Mix/Compilation #2   2+ Hours)|Ｓoｕnｄ Ｓtａtｉoｎ
-nli9sZhWgtM|5 Hours Of Smooth Weather Channel Vaporwave   Smooth Jazz|Weatherline International
-80Zv7K3LaUU|ＬＡＴＥ ＮＩＧＨＴ ＷＯＲＫ //  Nostalgic Officewave ~ Calm Vaporwave|utopic.dreamer
+FZUfiW3W1KY|NEON PALM MALL (Vaporwave Mix + Video)|SPLIFF RADIOショー
+aQkPcPqTq4M|MACINTOSH PLUS - リサフランク420 / 現代のコンピュー  (reupload)|ChocolateGinger
 
 == synthwave mix ==
-4xDzrJKXOOY|synthwave radio 🌌 beats to chill/game to|Lofi Girl
-6aouLxiL4Cw|B A D L A N D S - A Synthwave Mix for Galactic Explorers   Vol. 1|INEXED
 qQqz5p6Ev94|COLD FRONT [Chillsynth/Lofi Synthwave Mix]|Electronic Gems
+6aouLxiL4Cw|B A D L A N D S - A Synthwave Mix for Galactic Explorers   Vol. 1|INEXED
+oAV-RKImDCQ|V E S P E R  (Chillwave - Synthwave - Retrowave MIX)|INEXED

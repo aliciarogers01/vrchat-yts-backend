@@ -1,16 +1,16 @@
 # Hinders Nightclub - curated fallback board
-# generated 2027-01-01T05:01:14.777Z - update via queries.json
+# generated 2027-01-01T14:23:54.386Z - update via queries.json
 # format: videoId|title|channel
 
 == the weeknd ==
-O1OTWCd40bc|The Weeknd - Wicked Games (Official Video - Explicit)|The Weeknd
 yzTuBuRdAyA|The Weeknd - The Hills (Official Video)|The Weeknd
-M4ZoCHID9GI|The Weeknd - Call Out My Name (Official Video)|The Weeknd
+O1OTWCd40bc|The Weeknd - Wicked Games (Official Video - Explicit)|The Weeknd
+1XqIWr_WqM4|The Weeknd - Is There Someone Else? (Official Video)|The Weeknd
 
 == dance 2025 ==
-ViNdMgntPmk|AMAPIANO DANCE CHALLENGE 2025 😝💃|lavender 🫶🏽
-rcd4aROKcO4|Deep House Mix 2025 Vol.6 Pure Vocal Chill, Best Deep & Vocal House Music for Night & Summer Vibes|Deep Vocallo - Topic
-BXXft_Fg6eY|New Year Mix 2027   Party Club Dance Music 2027 - Best Remixes Of Popular Songs 2026 (DJ Silviu M)|Dj Silviu M Official
+KwiQAwv4oCk|Tiktok Dance Mashup 2025|Lela🫐
+m122ep1o1cY|BOOM BOOM MAMA   Dj Paul Regata remix   Dance workout ft. Danza Carol Angels|DanZa Carol
+l6mXhS03BMA|TikTok mashup 2025!☁️|Tropical Dances
 
 == reggaeton hits ==
 9d1x85ePscY|Reggaeton Mix Latino Vibes 2025 🔥 J Balvin, Anuel AA, Becky G, Ozuna, Nicky Jam, Shakira, Rosalia|Tropical Bull Media
@@ -18,11 +18,11 @@ mkcFQWvU0gM|Old School Reggaeton Mix   The Best of Old School Reggaeton by OSOCI
 3X9wEwulYhk|Wisin - Escápate Conmigo (Official Video) ft. Ozuna|Wisin
 
 == vaporwave ==
-nli9sZhWgtM|5 Hours Of Smooth Weather Channel Vaporwave   Smooth Jazz|Weatherline International
-xMBcH3zawe0|AUTUMN WEATHER CHANNEL VAPORWAVE 1989 // Nostalgic Vaporwave & VHS Aesthetics|utopic.dreamer
 tLYL_3NcJck|ＶＨＳ  １９９８． // Synthwave, Dreamwave, Vaporwave, Chillsynth|Luminescence
+xMBcH3zawe0|AUTUMN WEATHER CHANNEL VAPORWAVE 1989 // Nostalgic Vaporwave & VHS Aesthetics|utopic.dreamer
+FZUfiW3W1KY|NEON PALM MALL (Vaporwave Mix + Video)|SPLIFF RADIOショー
 
 == synthwave mix ==
-6aouLxiL4Cw|B A D L A N D S - A Synthwave Mix for Galactic Explorers   Vol. 1|INEXED
-ZpOS_3Tcm7Q|Summer 1985 – 1 Hour Synthwave Night Drive Mix|Velura Synthwave
 oAV-RKImDCQ|V E S P E R  (Chillwave - Synthwave - Retrowave MIX)|INEXED
+QBEvosdra48|YEAR 2170   Chill Synthwave Mix for Deep Focus & Productivity|NowhereTravelers
+0er2m_JIBdc|Cybercity Part 3 - A Synthwave Mix|Odysseus

@@ -1,28 +1,28 @@
 # Hinders Nightclub - curated fallback board
-# generated 2027-01-02T04:35:44.261Z - update via queries.json
+# generated 2027-01-02T12:55:04.272Z - update via queries.json
 # format: videoId|title|channel
 
 == the weeknd ==
+yzTuBuRdAyA|The Weeknd - The Hills (Official Video)|The Weeknd
 O1OTWCd40bc|The Weeknd - Wicked Games (Official Video - Explicit)|The Weeknd
-xe_iCkFsQKE|The Weeknd - Earned It (from Fifty Shades Of Grey) (Official Lyric Video)|The Weeknd
--OMptcPcw0Y|The Weeknd - Acquainted (Official Audio)|The Weeknd
+MTo4v_isbY0|The Weeknd - 12 Songs Full Album   Best Songs & Greatest Hits|Alolofi Mohammed
 
 == dance 2025 ==
-FcSjWMtQkCs|Popular Dance Trends Compiltion - January 2025 🎉 Part 1|One Challenge
-_Wg7LWQ-uZc|TIKTOK DANCE MASHUP 2025   Trending Dance Compilation - SEPTEMBER 2025   Part 1  #tiktok #dance|CHALA VIDZ
-Ct6YvfFr5MU|🔥 Viral Dance Trends #5   TikTok Dance Compilation 2025|Dance Hub
+KwiQAwv4oCk|Tiktok Dance Mashup 2025|Lela🫐
+zEw3q5UeJ3c|DANCE REMIX 2026- Top Remixes of Popular Songs 2026 - DJ Nightclub Party EDM Remix Mix 2025|EDM Ocean
+FK1tcu7DrDE|VIRAL DANCE 2025   Nonstop Tiktok Dance Workout l Zumba Dance|AMAZING Carlo Balingit - BMD CREW
 
 == reggaeton hits ==
 9d1x85ePscY|Reggaeton Mix Latino Vibes 2025 🔥 J Balvin, Anuel AA, Becky G, Ozuna, Nicky Jam, Shakira, Rosalia|Tropical Bull Media
-mkcFQWvU0gM|Old School Reggaeton Mix   The Best of Old School Reggaeton by OSOCITY|OSOCITYNATION
-3X9wEwulYhk|Wisin - Escápate Conmigo (Official Video) ft. Ozuna|Wisin
+qCi6m-aXp7M|REGGAETON VIEJO 2000S🔥DON OMAR, DADDY YANKEE, PLAN B, WISIN Y YANDEL - CANCIONES CLÁSICAS👍💬|Rock Anthems Forever Official
+6hh17h-Wd4Y|Best Latin Tropical Summer Fiesta Vibe Hits 2026 🌴 Playlist   Reggaeton Heat Mix|Reggaeton Studio
 
 == vaporwave ==
 FZUfiW3W1KY|NEON PALM MALL (Vaporwave Mix + Video)|SPLIFF RADIOショー
-AqGpeAXuaTc|It’s 1993 and you’re in a hotel pool (Vaporwave Mix)|Retro Player One
-8ph8-dLqqzY|THE NIGHT THE '90s ENDED // New Year's Eve Vaporwave With Real VHS Footage|utopic.dreamer
+mMMo0asCzxI|1 Hour Of Smooth Weather Channel Vaporwave for Deep Work|Weatherline International
+aQkPcPqTq4M|MACINTOSH PLUS - リサフランク420 / 現代のコンピュー  (reupload)|ChocolateGinger
 
 == synthwave mix ==
+4xDzrJKXOOY|synthwave radio 🌌 beats to chill/game to|Lofi Girl
 oAV-RKImDCQ|V E S P E R  (Chillwave - Synthwave - Retrowave MIX)|INEXED
-QBEvosdra48|YEAR 2170   Chill Synthwave Mix for Deep Focus & Productivity|NowhereTravelers
-6aouLxiL4Cw|B A D L A N D S - A Synthwave Mix for Galactic Explorers   Vol. 1|INEXED
+ZpOS_3Tcm7Q|Summer 1985 – 1 Hour Synthwave Night Drive Mix|Velura Synthwave
